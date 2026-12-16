@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "category": "01_Meadow_Grass_Wildflowers",
+    "slug": "sunlit_emerald_meadow_grass",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 3.68,
+    "albedo_mb": 6.15,
+    "normal_mb": 3.06,
+    "rough_mb": 1.32,
+    "cached": true
+  },
+  {
+    "id": 2,
+    "category": "01_Meadow_Grass_Wildflowers",
+    "slug": "wildflower_daisy_clover_meadow",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 4.04,
+    "albedo_mb": 6.61,
+    "normal_mb": 3.06,
+    "rough_mb": 1.21,
+    "cached": true
+  },
+  {
+    "id": 3,
+    "category": "01_Meadow_Grass_Wildflowers",
+    "slug": "golden_autumn_hillside_grass",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 4.37,
+    "albedo_mb": 6.1,
+    "normal_mb": 3.16,
+    "rough_mb": 1.21,
+    "cached": true
+  },
+  {
+    "id": 4,
+    "category": "01_Meadow_Grass_Wildflowers",
+    "slug": "velvet_forest_moss_turf",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 4.66,
+    "albedo_mb": 6.78,
+    "normal_mb": 3.26,
+    "rough_mb": 1.32,
+    "cached": true
+  },
+  {
+    "id": 5,
+    "category": "01_Meadow_Grass_Wildflowers",
+    "slug": "pastel_lavender_spring_grass",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 3.69,
+    "albedo_mb": 6.42,
+    "normal_mb": 2.75,
+    "rough_mb": 1.4,
+    "cached": true
+  },
+  {
+    "id": 6,
+    "category": "02_Shrine_Stone_Cobble",
+    "slug": "mossy_shrine_flagstones",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 3.6,
+    "albedo_mb": 6.49,
+    "normal_mb": 3.5,
+    "rough_mb": 1.38,
+    "cached": true
+  },
+  {
+    "id": 7,
+    "category": "02_Shrine_Stone_Cobble",
+    "slug": "village_cobblestone_lane",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 7.66,
+    "albedo_mb": 6.57,
+    "normal_mb": 4.32,
+    "rough_mb": 1.56,
+    "cached": true
+  },
+  {
+    "id": 8,
+    "category": "02_Shrine_Stone_Cobble",
+    "slug": "ancient_temple_stone_blocks",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 4.49,
+    "albedo_mb": 6.1,
+    "normal_mb": 2.98,
+    "rough_mb": 1.21,
+    "cached": true
+  },
+  {
+    "id": 9,
+    "category": "02_Shrine_Stone_Cobble",
+    "slug": "stepping_stones_moss_bed",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 4.95,
+    "albedo_mb": 6.26,
+    "normal_mb": 3.69,
+    "rough_mb": 1.33,
+    "cached": true
+  },
+  {
+    "id": 10,
+    "category": "02_Shrine_Stone_Cobble",
+    "slug": "carved_shrine_courtyard_pavers",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 2.46,
+    "albedo_mb": 6.1,
+    "normal_mb": 3.13,
+    "rough_mb": 1.29,
+    "cached": true
+  },
+  {
+    "id": 11,
+    "category": "03_Tatami_Temple_Wood",
+    "slug": "classic_woven_tatami_mat",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 13.31,
+    "albedo_mb": 6.5,
+    "normal_mb": 2.39,
+    "rough_mb": 0.98,
+    "cached": true
+  },
+  {
+    "id": 12,
+    "category": "03_Tatami_Temple_Wood",
+    "slug": "warm_hinoki_temple_planks",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 9.22,
+    "albedo_mb": 5.45,
+    "normal_mb": 1.77,
+    "rough_mb": 1.18,
+    "cached": true
+  },
+  {
+    "id": 13,
+    "category": "03_Tatami_Temple_Wood",
+    "slug": "aged_cedar_shrine_boarding",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 1.65,
+    "albedo_mb": 4.54,
+    "normal_mb": 1.88,
+    "rough_mb": 1.08,
+    "cached": true
+  },
+  {
+    "id": 14,
+    "category": "03_Tatami_Temple_Wood",
+    "slug": "shoji_washi_paper_lattice",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 3.44,
+    "albedo_mb": 5.08,
+    "normal_mb": 1.53,
+    "rough_mb": 0.76,
+    "cached": true
+  },
+  {
+    "id": 15,
+    "category": "03_Tatami_Temple_Wood",
+    "slug": "vermilion_lacquer_wood_slats",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 2.52,
+    "albedo_mb": 4.69,
+    "normal_mb": 1.68,
+    "rough_mb": 1.07,
+    "cached": true
+  },
+  {
+    "id": 16,
+    "category": "04_Sakura_Dirt_Gravel",
+    "slug": "sakura_petals_on_soft_earth",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 7.69,
+    "albedo_mb": 6.72,
+    "normal_mb": 3.32,
+    "rough_mb": 1.29,
+    "cached": true
+  },
+  {
+    "id": 17,
+    "category": "04_Sakura_Dirt_Gravel",
+    "slug": "raked_zen_garden_gravel",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 3.39,
+    "albedo_mb": 6.21,
+    "normal_mb": 2.77,
+    "rough_mb": 1.51,
+    "cached": true
+  },
+  {
+    "id": 18,
+    "category": "04_Sakura_Dirt_Gravel",
+    "slug": "warm_country_dirt_trail",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 2.33,
+    "albedo_mb": 5.09,
+    "normal_mb": 2.31,
+    "rough_mb": 1.31,
+    "cached": true
+  },
+  {
+    "id": 19,
+    "category": "04_Sakura_Dirt_Gravel",
+    "slug": "sakura_petal_carpet_grass",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 4.22,
+    "albedo_mb": 6.19,
+    "normal_mb": 3.05,
+    "rough_mb": 1.25,
+    "cached": true
+  },
+  {
+    "id": 20,
+    "category": "04_Sakura_Dirt_Gravel",
+    "slug": "river_pebble_garden_gravel",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 8.13,
+    "albedo_mb": 7.53,
+    "normal_mb": 4.8,
+    "rough_mb": 1.51,
+    "cached": true
+  },
+  {
+    "id": 21,
+    "category": "05_Roof_Tiles_Plaster",
+    "slug": "slate_blue_kawara_roof_tiles",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 5.87,
+    "albedo_mb": 5.63,
+    "normal_mb": 2.61,
+    "rough_mb": 1.27,
+    "cached": true
+  },
+  {
+    "id": 22,
+    "category": "05_Roof_Tiles_Plaster",
+    "slug": "terracotta_fantasy_roof_shingles",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 9.38,
+    "albedo_mb": 6.22,
+    "normal_mb": 3.64,
+    "rough_mb": 1.54,
+    "cached": true
+  },
+  {
+    "id": 23,
+    "category": "05_Roof_Tiles_Plaster",
+    "slug": "warm_shikkui_white_plaster",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 1.93,
+    "albedo_mb": 5.33,
+    "normal_mb": 1.54,
+    "rough_mb": 2.22,
+    "cached": true
+  },
+  {
+    "id": 24,
+    "category": "05_Roof_Tiles_Plaster",
+    "slug": "glazed_jade_temple_roof_tiles",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 5.18,
+    "albedo_mb": 6.83,
+    "normal_mb": 4.48,
+    "rough_mb": 1.59,
+    "cached": true
+  },
+  {
+    "id": 25,
+    "category": "05_Roof_Tiles_Plaster",
+    "slug": "aged_ochre_cottage_stucco",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 3.55,
+    "albedo_mb": 5.9,
+    "normal_mb": 2.43,
+    "rough_mb": 1.84,
+    "cached": true
+  },
+  {
+    "id": 26,
+    "category": "06_Water_Pond_Riverbed",
+    "slug": "cel_turquoise_water_caustics",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 1.84,
+    "albedo_mb": 4.5,
+    "normal_mb": 1.6,
+    "rough_mb": 1.08,
+    "cached": true
+  },
+  {
+    "id": 27,
+    "category": "06_Water_Pond_Riverbed",
+    "slug": "tranquil_koi_lily_pond",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 1.96,
+    "albedo_mb": 5.72,
+    "normal_mb": 2.02,
+    "rough_mb": 1.21,
+    "cached": true
+  },
+  {
+    "id": 28,
+    "category": "06_Water_Pond_Riverbed",
+    "slug": "shallow_crystal_riverbed_stones",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 8.07,
+    "albedo_mb": 7.32,
+    "normal_mb": 4.55,
+    "rough_mb": 1.74,
+    "cached": true
+  },
+  {
+    "id": 29,
+    "category": "06_Water_Pond_Riverbed",
+    "slug": "deep_azure_ocean_ripples",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 3.56,
+    "albedo_mb": 5.61,
+    "normal_mb": 2.36,
+    "rough_mb": 1.04,
+    "cached": true
+  },
+  {
+    "id": 30,
+    "category": "06_Water_Pond_Riverbed",
+    "slug": "sakura_floating_stream_water",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 2.16,
+    "albedo_mb": 5.24,
+    "normal_mb": 1.59,
+    "rough_mb": 1.19,
+    "cached": true
+  },
+  {
+    "id": 31,
+    "category": "07_Cliff_Bark_Bamboo",
+    "slug": "stylized_mountain_cliff_strata",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 3.92,
+    "albedo_mb": 6.59,
+    "normal_mb": 3.71,
+    "rough_mb": 1.34,
+    "cached": true
+  },
+  {
+    "id": 32,
+    "category": "07_Cliff_Bark_Bamboo",
+    "slug": "mossy_highland_granite_cliff",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 3.88,
+    "albedo_mb": 6.05,
+    "normal_mb": 3.7,
+    "rough_mb": 1.4,
+    "cached": true
+  },
+  {
+    "id": 33,
+    "category": "07_Cliff_Bark_Bamboo",
+    "slug": "sakura_cherry_tree_bark",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 5.36,
+    "albedo_mb": 6.63,
+    "normal_mb": 3.49,
+    "rough_mb": 1.4,
+    "cached": true
+  },
+  {
+    "id": 34,
+    "category": "07_Cliff_Bark_Bamboo",
+    "slug": "ancient_forest_cedar_bark",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 3.93,
+    "albedo_mb": 6.83,
+    "normal_mb": 3.69,
+    "rough_mb": 1.37,
+    "cached": true
+  },
+  {
+    "id": 35,
+    "category": "07_Cliff_Bark_Bamboo",
+    "slug": "vibrant_green_bamboo_stalks",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 6.53,
+    "albedo_mb": 6.24,
+    "normal_mb": 2.96,
+    "rough_mb": 1.25,
+    "cached": true
+  },
+  {
+    "id": 36,
+    "category": "08_Town_Market_Runes",
+    "slug": "fantasy_town_plaza_mosaic",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 6.71,
+    "albedo_mb": 7.74,
+    "normal_mb": 4.67,
+    "rough_mb": 1.77,
+    "cached": true
+  },
+  {
+    "id": 37,
+    "category": "08_Town_Market_Runes",
+    "slug": "warm_bakery_cottage_brick",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 11.44,
+    "albedo_mb": 6.3,
+    "normal_mb": 3.45,
+    "rough_mb": 1.4,
+    "cached": true
+  },
+  {
+    "id": 38,
+    "category": "08_Town_Market_Runes",
+    "slug": "herringbone_market_pavers",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 6.12,
+    "albedo_mb": 6.99,
+    "normal_mb": 4.09,
+    "rough_mb": 1.66,
+    "cached": true
+  },
+  {
+    "id": 39,
+    "category": "08_Town_Market_Runes",
+    "slug": "glowing_cyan_rune_flagstones",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 9.73,
+    "albedo_mb": 6.54,
+    "normal_mb": 3.72,
+    "rough_mb": 1.66,
+    "cached": true
+  },
+  {
+    "id": 40,
+    "category": "08_Town_Market_Runes",
+    "slug": "golden_astral_sanctuary_tiles",
+    "out_size": [
+      2048,
+      2048
+    ],
+    "seam_err_l1": 6.09,
+    "albedo_mb": 6.65,
+    "normal_mb": 3.67,
+    "rough_mb": 1.82,
+    "cached": true
+  }
+]

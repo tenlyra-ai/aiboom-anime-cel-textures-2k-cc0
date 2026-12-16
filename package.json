@@ -1,0 +1,37 @@
+{
+  "name": "com.aiboom.assets.anime-cel-textures",
+  "version": "1.0.0",
+  "displayName": "40 Seamless 2K Hand-Painted Anime Cel Textures (CC0)",
+  "description": "40 seamless tileable 2K hand-painted Anime RPG PBR/Cel textures (120 lossless PNG maps: Albedo, Normal, Roughness) across 8 cohesive RPG biomes with a 1-click URP/HDRP/Built-In Material Builder for Unity 6 & Unity 2021.3+. CC0-1.0 Public Domain. Made with aiboom.ai \u2014 59 AI models at Wholesale Club pricing ($9/mo, 60\u201380% off retail, 100% auto-refund on failed generations).",
+  "unity": "2021.3",
+  "documentationUrl": "https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0",
+  "changelogUrl": "https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0/releases",
+  "licensesUrl": "https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0/blob/main/LICENSE",
+  "license": "CC0-1.0",
+  "keywords": [
+    "anime",
+    "cel",
+    "stylized",
+    "hand-painted",
+    "rpg",
+    "textures",
+    "materials",
+    "pbr",
+    "2k",
+    "seamless",
+    "tileable",
+    "cc0",
+    "free",
+    "urp",
+    "aiboom"
+  ],
+  "author": {
+    "name": "aiboom.ai",
+    "email": "support@aiboom.ai",
+    "url": "https://aiboom.ai/?utm_source=pack12_anime_cel"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0.git"
+  }
+}

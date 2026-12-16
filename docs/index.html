@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>40 Seamless 2K Hand-Painted Anime Cel Textures (CC0-1.0) — Interactive Tile Gallery</title>
+  <meta name="description" content="40 seamless tileable 2K hand-painted stylized Anime RPG PBR/Cel textures (120 lossless PNG maps: Albedo, Normal, Roughness) across 8 biomes. 100% CC0-1.0 Public Domain. Made with aiboom.ai." />
+  <meta property="og:title" content="40 Seamless 2K Hand-Painted Anime Cel Textures (CC0-1.0)" />
+  <meta property="og:description" content="Interactive seamless tile gallery: test 1x1, 2x2, 3x3 & 4x4 wrap tiling and Albedo / Normal / Roughness maps live. Free CC0 pack made with aiboom.ai." />
+  <meta property="og:image" content="cover_1920x1080.png" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f8fafc;
+      --bg-muted: #f1f5f9;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent: #0f9d6e;
+      --accent-dark: #0a7a55;
+      --accent-soft: #ecfdf5;
+      --indigo: #4f46e5;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.07);
+      --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.16);
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+      --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container { max-width: 1360px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--text);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .brand-name { font-weight: 800; font-size: 18px; letter-spacing: -0.03em; }
+    .brand-pill {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-dark);
+      background: var(--accent-soft);
+      border: 1px solid #a7f3d0;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .btn:hover { background: var(--bg-soft); border-color: #94a3b8; }
+    .btn-primary {
+      background: var(--text);
+      border-color: var(--text);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: #1e293b; border-color: #1e293b; }
+    .btn-accent {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn-accent:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+
+    /* Hero */
+    .hero {
+      padding: 46px 0 34px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+      background: var(--accent-soft);
+      border: 1px solid #a7f3d0;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 4.2vw, 50px);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+    .hero-lead {
+      font-size: 18px;
+      color: var(--text-secondary);
+      max-width: 660px;
+      margin-bottom: 22px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .stat-val { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--text); }
+    .stat-lbl { font-size: 13px; color: var(--text-muted); }
+
+    .hero-preview-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+    }
+    .hero-preview-canvas {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background-repeat: repeat;
+      background-position: 0 0;
+      transition: background-size 0.2s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-preview-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      flex-wrap: wrap;
+    }
+
+    /* Controls Bar */
+    .controls-wrap {
+      position: sticky;
+      top: 63px;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    .controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .search-box {
+      position: relative;
+      flex: 1 1 250px;
+      max-width: 340px;
+    }
+    .search-box input {
+      width: 100%;
+      font-family: inherit;
+      font-size: 15px;
+      padding: 9px 14px 9px 38px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--text);
+      outline: none;
+    }
+    .search-box input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(15, 157, 110, 0.12); }
+    .search-box svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+    .segmented-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .seg-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+    .segmented {
+      display: inline-flex;
+      background: var(--bg-muted);
+      padding: 3px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .seg-btn.active {
+      background: #ffffff;
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Biome Pills */
+    .biome-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 18px 0 8px;
+    }
+    .biome-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .biome-pill:hover { border-color: var(--border-strong); color: var(--text); }
+    .biome-pill.active {
+      background: var(--text);
+      border-color: var(--text);
+      color: #ffffff;
+    }
+    .biome-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+
+    /* Gallery Grid */
+    .gallery-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0 18px;
+      color: var(--text-muted);
+      font-size: 14px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(268px, 1fr));
+      gap: 20px;
+      padding-bottom: 56px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+    .tile-stage {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background-color: var(--bg-muted);
+      background-repeat: repeat;
+      background-position: 0 0;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+    .tile-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+    }
+    .tile-mode-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(15, 23, 42, 0.82);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .card-body {
+      padding: 14px 15px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+    .card-biome {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.015em;
+    }
+    .card-specs {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-family: var(--font-mono);
+      color: var(--text-muted);
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--bg-muted);
+    }
+
+    /* Engine Integration Section */
+    .engines-section {
+      border-top: 1px solid var(--border);
+      padding: 52px 0;
+      background: var(--bg-soft);
+    }
+    .section-title {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 8px;
+    }
+    .section-sub { color: var(--text-secondary); font-size: 16px; margin-bottom: 26px; max-width: 720px; }
+    .engine-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .engine-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+    .engine-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+    .engine-card p { font-size: 14px; color: var(--text-secondary); margin-bottom: 12px; }
+    .code-mini {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text);
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    /* Footer / Attribution Banner */
+    .cta-banner {
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      padding: 48px 0;
+    }
+    .cta-box {
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      background: var(--bg-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .cta-box h2 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .cta-box p { color: var(--text-secondary); font-size: 16px; max-width: 680px; }
+
+    /* Modal Inspector */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(15, 23, 42, 0.52);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      width: min(1140px, 100%);
+      max-height: 92vh;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      box-shadow: var(--shadow-lg);
+    }
+    .modal-stage-wrap {
+      background: var(--bg-muted);
+      position: relative;
+      min-height: 460px;
+      display: flex;
+      flex-direction: column;
+    }
+    .modal-canvas {
+      flex: 1;
+      background-repeat: repeat;
+      background-position: 0 0;
+      cursor: grab;
+      min-height: 420px;
+    }
+    .modal-canvas:active { cursor: grabbing; }
+    .modal-stage-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .modal-info {
+      padding: 24px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      border-left: 1px solid var(--border);
+    }
+    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .modal-close {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      cursor: pointer;
+      font-size: 18px;
+      color: var(--text);
+      flex-shrink: 0;
+    }
+    .modal-close:hover { background: var(--bg-soft); }
+    .kv-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .kv {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .kv-k { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); font-weight: 700; }
+    .kv-v { font-size: 14px; font-weight: 700; font-family: var(--font-mono); margin-top: 2px; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--bg-muted);
+      color: var(--text-secondary);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .channel-thumbs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .ch-thumb {
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      background: #ffffff;
+      padding: 0;
+      text-align: center;
+    }
+    .ch-thumb.active { border-color: var(--accent); }
+    .ch-thumb img { width: 100%; aspect-ratio: 1/1; object-fit: cover; display: block; }
+    .ch-thumb span { display: block; font-size: 11px; font-weight: 700; padding: 5px; color: var(--text); }
+
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .modal { grid-template-columns: 1fr; max-height: 94vh; overflow-y: auto; }
+      .modal-info { border-left: none; border-top: 1px solid var(--border); }
+      .controls-wrap { position: static; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="https://aiboom.ai/?utm_source=pack12_anime_cel" target="_blank" rel="noopener">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <rect x="2" y="2" width="5" height="5" rx="1.2" fill="#FFFFFF"/>
+            <rect x="9" y="2" width="5" height="5" rx="1.2" fill="#10B981"/>
+            <rect x="2" y="9" width="5" height="5" rx="1.2" fill="#38BDF8"/>
+            <rect x="9" y="9" width="5" height="5" rx="1.2" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-name">aiboom</span>
+        <span class="brand-pill">CC0-1.0 Pack #12</span>
+      </a>
+      <nav class="nav-links">
+        <a class="btn" href="https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0" target="_blank" rel="noopener">GitHub Repo</a>
+        <a class="btn" href="https://openupm.com/packages/com.aiboom.studio" target="_blank" rel="noopener">Unity SDK (OpenUPM)</a>
+        <a class="btn" href="https://github.com/tenlyra-ai/blender-aiboom-addon" target="_blank" rel="noopener">Blender Addon</a>
+        <a class="btn btn-primary" href="https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0/releases/tag/v1.0.0" target="_blank" rel="noopener">Download 2K ZIPs (v1.0.0)</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">100% Free · CC0-1.0 Public Domain · Game-Ready 2K</div>
+        <h1>40 Seamless 2K Hand-Painted Anime Cel Textures</h1>
+        <p class="hero-lead">
+          Strictly orthographic, flat-lit, horizontally &amp; vertically tileable Anime RPG materials across 8 cohesive biomes.
+          Every material includes 2048×2048 lossless <strong>Albedo</strong>, <strong>Normal (+Y OpenGL)</strong>, and <strong>Roughness</strong> maps — ready for Unity, Blender, Unreal Engine 5, and Godot 4.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0/releases/tag/v1.0.0" target="_blank" rel="noopener">Download All 120 2K PNGs (CC0)</a>
+          <a class="btn" href="#gallery">Test Seamless Tiling Below</a>
+          <a class="btn" href="contact_sheet_2560x1440.jpg" target="_blank" rel="noopener">Full Contact Sheet</a>
+        </div>
+        <div class="stats-row">
+          <div><div class="stat-val">40</div><div class="stat-lbl">Seamless Materials</div></div>
+          <div><div class="stat-val">120</div><div class="stat-lbl">2K Lossless PNG Maps</div></div>
+          <div><div class="stat-val">8</div><div class="stat-lbl">Cohesive RPG Biomes</div></div>
+          <div><div class="stat-val">CC0-1.0</div><div class="stat-lbl">Commercial Safe</div></div>
+        </div>
+      </div>
+
+      <div class="hero-preview-card">
+        <div id="heroTileStage" class="hero-preview-canvas"></div>
+        <div class="hero-preview-meta">
+          <span id="heroTileName"><strong>Live 2×2 Seamless Check:</strong> Mossy Shrine Flagstones</span>
+          <div class="segmented" aria-label="Hero tile preview repeat">
+            <button class="seg-btn" data-hero-tile="1">1×1</button>
+            <button class="seg-btn active" data-hero-tile="2">2×2</button>
+            <button class="seg-btn" data-hero-tile="3">3×3</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="controls-wrap">
+    <div class="container">
+      <div class="controls-row">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input id="searchInput" type="search" placeholder="Search grass, tatami, sakura, roof, rune..." aria-label="Search textures" />
+        </div>
+
+        <div class="segmented-group">
+          <span class="seg-label">Tile Preview</span>
+          <div class="segmented" id="tileModeControl" role="group" aria-label="Seamless tile repeat toggle">
+            <button class="seg-btn" data-tile="1">1×1 Single</button>
+            <button class="seg-btn active" data-tile="2">2×2 Seamless</button>
+            <button class="seg-btn" data-tile="3">3×3 Grid</button>
+          </div>
+
+          <span class="seg-label">Map</span>
+          <div class="segmented" id="mapChannelControl" role="group" aria-label="PBR map channel switcher">
+            <button class="seg-btn active" data-map="albedo">Albedo</button>
+            <button class="seg-btn" data-map="normal">Normal</button>
+            <button class="seg-btn" data-map="roughness">Roughness</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="biomeBar" class="biome-bar" role="tablist" aria-label="Filter by RPG biome"></div>
+    <div class="gallery-meta">
+      <span id="resultCount">Showing 40 of 40 seamless 2K materials</span>
+      <span>Click any card to open the interactive pan &amp; zoom seamless wrap inspector</span>
+    </div>
+    <div id="galleryGrid" class="grid"></div>
+  </main>
+
+  <section class="engines-section">
+    <div class="container">
+      <h2 class="section-title">Drop-In Ready for Every 3D Engine</h2>
+      <p class="section-sub">
+        All 40 materials ship with open-source one-click setup scripts and standard OpenGL (+Y) tangent-space normal maps.
+      </p>
+      <div class="engine-grid">
+        <div class="engine-card">
+          <h3>Unity 6 / OpenUPM (URP · HDRP)</h3>
+          <p>Includes root <code>package.json</code> (<code>com.aiboom.assets.anime-cel-textures</code>) and a 1-click Editor script that wires all 40 materials.</p>
+          <div class="code-mini">Tools → aiboom → Anime Cel Textures
+→ Generate All 40 Materials</div>
+        </div>
+        <div class="engine-card">
+          <h3>Blender 4.2 / 5.x Asset Browser</h3>
+          <p>Native <code>anime_cel_textures_2k.blend</code> with 40 marked Principled BSDF assets organized into 8 biome catalogs.</p>
+          <div class="code-mini">Preferences → File Paths → Asset Libraries
+→ Add unzipped pack folder</div>
+        </div>
+        <div class="engine-card">
+          <h3>Unreal Engine 5 &amp; Godot 4</h3>
+          <p>Includes UE5 Python auto-importer (auto-flips Green Channel <code>-Y</code>) and Godot 4 EditorScript generating 40 <code>.tres</code> materials.</p>
+          <div class="code-mini">UE5: Tools → Execute Python Script
+Godot: import_anime_cel_materials.gd</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="cta-banner">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <h2>Need More Biomes Matching This Exact Style?</h2>
+          <p>
+            Made with <a href="https://aiboom.ai/?utm_source=pack12_anime_cel" target="_blank" rel="noopener" style="color:var(--accent-dark);font-weight:700;">aiboom.ai</a> —
+            59 AI models at Wholesale Club pricing (<code>$9/mo</code>, 60–80% off retail, 100% auto-refund on failed generations).
+            Generate custom 2K textures inside Unity or Blender with our free plugins.
+          </p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn btn-accent" href="https://aiboom.ai/?utm_source=pack12_anime_cel" target="_blank" rel="noopener">Open aiboom.ai</a>
+          <a class="btn" href="https://openupm.com/packages/com.aiboom.studio" target="_blank" rel="noopener">Unity SDK</a>
+          <a class="btn" href="https://github.com/tenlyra-ai/blender-aiboom-addon" target="_blank" rel="noopener">Blender Addon</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Seamless Inspector Modal -->
+  <div id="inspectorBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-stage-wrap">
+        <div id="modalCanvas" class="modal-canvas" title="Drag to pan across seamless wrap boundaries"></div>
+        <div class="modal-stage-toolbar">
+          <div class="segmented" id="modalTileControl">
+            <button class="seg-btn" data-mtile="1">1×1</button>
+            <button class="seg-btn active" data-mtile="2">2×2</button>
+            <button class="seg-btn" data-mtile="3">3×3</button>
+            <button class="seg-btn" data-mtile="4">4×4</button>
+          </div>
+          <span style="font-size:12px;color:var(--text-muted);font-weight:600;">Drag canvas to pan across wrap edges</span>
+        </div>
+      </div>
+      <div class="modal-info">
+        <div class="modal-head">
+          <div>
+            <div id="modalBiome" class="card-biome"></div>
+            <h2 id="modalTitle" style="font-size:24px;font-weight:800;letter-spacing:-0.02em;margin-top:4px;"></h2>
+            <div id="modalSlug" style="font-family:var(--font-mono);font-size:12px;color:var(--text-muted);margin-top:2px;"></div>
+          </div>
+          <button id="modalClose" class="modal-close" aria-label="Close inspector">×</button>
+        </div>
+
+        <div>
+          <div class="seg-label" style="margin-bottom:8px;">Switch PBR / Cel Map Channel</div>
+          <div class="channel-thumbs" id="modalChannels"></div>
+        </div>
+
+        <div class="kv-grid" id="modalSpecs"></div>
+        <div class="tag-list" id="modalTags"></div>
+
+        <div style="margin-top:auto;display:flex;flex-direction:column;gap:8px;padding-top:10px;border-top:1px solid var(--border);">
+          <a id="modalBiomeZip" class="btn btn-primary" style="justify-content:center;" target="_blank" rel="noopener">Download 2K Biome ZIP (Albedo + Normal + Roughness)</a>
+          <a id="modalAllZip" class="btn" style="justify-content:center;" href="https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0/releases/tag/v1.0.0" target="_blank" rel="noopener">View All Downloads on GitHub Release v1.0.0</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const RELEASE_BASE = "https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0/releases/download/v1.0.0";
+    let MANIFEST = null;
+    let activeBiome = "all";
+    let tileRepeat = 2;
+    let mapChannel = "albedo";
+    let searchQuery = "";
+    let heroRepeat = 2;
+    let modalItem = null;
+    let modalRepeat = 2;
+    let modalChannel = "albedo";
+    let panX = 0, panY = 0, dragging = false, startX = 0, startY = 0;
+
+    function previewPath(m, ch) {
+      return `previews/${m.category}/${m.slug}_${ch}.webp`;
+    }
+
+    function applyTileStyle(el, url, repeat) {
+      el.style.backgroundImage = `url("${url}")`;
+      const pct = (100 / repeat).toFixed(4) + "%";
+      el.style.backgroundSize = `${pct} ${pct}`;
+    }
+
+    function updateHeroStage() {
+      if (!MANIFEST) return;
+      const sample = MANIFEST.materials.find(m => m.slug === "mossy_shrine_flagstones") || MANIFEST.materials[0];
+      const stage = document.getElementById("heroTileStage");
+      const url = previewPath(sample, "albedo");
+      stage.style.backgroundImage = `url("${url}")`;
+      const px = Math.round(520 / heroRepeat);
+      stage.style.backgroundSize = `${px}px ${px}px`;
+      document.getElementById("heroTileName").innerHTML =
+        `<strong>Live ${heroRepeat}×${heroRepeat} Seamless Check:</strong> ${sample.name}`;
+    }
+
+    function renderBiomes() {
+      const bar = document.getElementById("biomeBar");
+      bar.innerHTML = "";
+      const allBtn = document.createElement("button");
+      allBtn.className = "biome-pill" + (activeBiome === "all" ? " active" : "");
+      allBtn.innerHTML = `All 8 Biomes <span style="opacity:0.7">(${MANIFEST.materials.length})</span>`;
+      allBtn.onclick = () => { activeBiome = "all"; renderBiomes(); renderGrid(); };
+      bar.appendChild(allBtn);
+
+      for (const b of MANIFEST.biomes) {
+        const btn = document.createElement("button");
+        btn.className = "biome-pill" + (activeBiome === b.id ? " active" : "");
+        btn.innerHTML = `<span class="biome-dot" style="background:${b.accent}"></span>0${b.index} · ${b.short}`;
+        btn.onclick = () => { activeBiome = b.id; renderBiomes(); renderGrid(); };
+        bar.appendChild(btn);
+      }
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("galleryGrid");
+      const q = searchQuery.trim().toLowerCase();
+      const biomesById = Object.fromEntries(MANIFEST.biomes.map(b => [b.id, b]));
+      const filtered = MANIFEST.materials.filter(m => {
+        if (activeBiome !== "all" && m.category !== activeBiome) return false;
+        if (!q) return true;
+        const hay = `${m.name} ${m.slug} ${biomesById[m.category].label} ${(m.tags || []).join(" ")}`.toLowerCase();
+        return hay.includes(q);
+      });
+
+      document.getElementById("resultCount").textContent =
+        `Showing ${filtered.length} of ${MANIFEST.materials.length} seamless 2K materials (${tileRepeat}×${tileRepeat} tile · ${mapChannel})`;
+
+      grid.innerHTML = "";
+      for (const m of filtered) {
+        const b = biomesById[m.category];
+        const card = document.createElement("article");
+        card.className = "card";
+        card.onclick = () => openModal(m);
+
+        const stage = document.createElement("div");
+        stage.className = "tile-stage";
+        applyTileStyle(stage, previewPath(m, mapChannel), tileRepeat);
+        stage.innerHTML = `
+          <span class="tile-badge">#${String(m.id).padStart(2, "0")}</span>
+          <span class="tile-mode-badge">${tileRepeat}×${tileRepeat} · ${mapChannel}</span>
+        `;
+
+        const body = document.createElement("div");
+        body.className = "card-body";
+        body.innerHTML = `
+          <div class="card-biome"><span class="biome-dot" style="background:${b.accent}"></span>${b.short}</div>
+          <div class="card-title">${m.name}</div>
+          <div class="card-specs">
+            <span>2048×2048 PNG</span>
+            <span>R ${m.roughness_range[0].toFixed(2)}–${m.roughness_range[1].toFixed(2)}</span>
+          </div>
+        `;
+        card.appendChild(stage);
+        card.appendChild(body);
+        grid.appendChild(card);
+      }
+    }
+
+    function updateModalCanvas() {
+      if (!modalItem) return;
+      const canvas = document.getElementById("modalCanvas");
+      const url = previewPath(modalItem, modalChannel);
+      canvas.style.backgroundImage = `url("${url}")`;
+      const sz = Math.round(580 / modalRepeat);
+      canvas.style.backgroundSize = `${sz}px ${sz}px`;
+      canvas.style.backgroundPosition = `${panX}px ${panY}px`;
+      document.querySelectorAll("#modalChannels .ch-thumb").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.ch === modalChannel);
+      });
+      document.querySelectorAll("#modalTileControl .seg-btn").forEach(btn => {
+        btn.classList.toggle("active", Number(btn.dataset.mtile) === modalRepeat);
+      });
+    }
+
+    function openModal(m) {
+      modalItem = m;
+      modalRepeat = tileRepeat;
+      modalChannel = mapChannel;
+      panX = 0; panY = 0;
+      const b = MANIFEST.biomes.find(x => x.id === m.category);
+      document.getElementById("modalBiome").innerHTML = `<span class="biome-dot" style="background:${b.accent}"></span>Biome 0${b.index} · ${b.label}`;
+      document.getElementById("modalTitle").textContent = `#${String(m.id).padStart(2, "0")} ${m.name}`;
+      document.getElementById("modalSlug").textContent = `${m.category}/${m.slug}_{albedo,normal,roughness}.png`;
+
+      const chBox = document.getElementById("modalChannels");
+      chBox.innerHTML = ["albedo", "normal", "roughness"].map(ch => `
+        <button class="ch-thumb ${ch === modalChannel ? "active" : ""}" data-ch="${ch}">
+          <img src="${previewPath(m, ch)}" alt="${m.name} ${ch}" loading="lazy" />
+          <span>${ch.toUpperCase()}</span>
+        </button>
+      `).join("");
+      chBox.querySelectorAll(".ch-thumb").forEach(btn => {
+        btn.onclick = () => { modalChannel = btn.dataset.ch; updateModalCanvas(); };
+      });
+
+      document.getElementById("modalSpecs").innerHTML = `
+        <div class="kv"><div class="kv-k">Resolution</div><div class="kv-v">2048×2048 PNG</div></div>
+        <div class="kv"><div class="kv-k">Normal Space</div><div class="kv-v">+Y OpenGL</div></div>
+        <div class="kv"><div class="kv-k">Roughness</div><div class="kv-v">${m.roughness_range[0].toFixed(2)} – ${m.roughness_range[1].toFixed(2)}</div></div>
+        <div class="kv"><div class="kv-k">Metallic</div><div class="kv-v">${m.metallic.toFixed(2)}</div></div>
+      `;
+      document.getElementById("modalTags").innerHTML = (m.tags || []).map(t => `<span class="tag">#${t}</span>`).join("");
+      document.getElementById("modalBiomeZip").href = `${RELEASE_BASE}/aiboom-anime-cel-2k-${m.category}-v1.0.0.zip`;
+      document.getElementById("modalBiomeZip").textContent = `Download Biome 0${b.index} 2K ZIP (15 Lossless PNGs)`;
+
+      updateModalCanvas();
+      document.getElementById("inspectorBackdrop").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("inspectorBackdrop").classList.remove("open");
+    }
+
+    document.getElementById("modalClose").onclick = closeModal;
+    document.getElementById("inspectorBackdrop").onclick = (e) => {
+      if (e.target.id === "inspectorBackdrop") closeModal();
+    };
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+
+    // Drag-to-pan across wrap edges in inspector modal
+    const mCanvas = document.getElementById("modalCanvas");
+    mCanvas.addEventListener("mousedown", (e) => {
+      dragging = true; startX = e.clientX - panX; startY = e.clientY - panY;
+    });
+    window.addEventListener("mousemove", (e) => {
+      if (!dragging) return;
+      panX = e.clientX - startX; panY = e.clientY - startY;
+      mCanvas.style.backgroundPosition = `${panX}px ${panY}px`;
+    });
+    window.addEventListener("mouseup", () => { dragging = false; });
+
+    document.querySelectorAll("#tileModeControl .seg-btn").forEach(btn => {
+      btn.onclick = () => {
+        tileRepeat = Number(btn.dataset.tile);
+        document.querySelectorAll("#tileModeControl .seg-btn").forEach(b => b.classList.toggle("active", b === btn));
+        renderGrid();
+      };
+    });
+
+    document.querySelectorAll("#mapChannelControl .seg-btn").forEach(btn => {
+      btn.onclick = () => {
+        mapChannel = btn.dataset.map;
+        document.querySelectorAll("#mapChannelControl .seg-btn").forEach(b => b.classList.toggle("active", b === btn));
+        renderGrid();
+      };
+    });
+
+    document.querySelectorAll("[data-hero-tile]").forEach(btn => {
+      btn.onclick = () => {
+        heroRepeat = Number(btn.dataset.heroTile);
+        document.querySelectorAll("[data-hero-tile]").forEach(b => b.classList.toggle("active", b === btn));
+        updateHeroStage();
+      };
+    });
+
+    document.querySelectorAll("#modalTileControl .seg-btn").forEach(btn => {
+      btn.onclick = () => {
+        modalRepeat = Number(btn.dataset.mtile);
+        updateModalCanvas();
+      };
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderGrid();
+    });
+
+    fetch("manifest.json")
+      .then(r => r.json())
+      .then(data => {
+        MANIFEST = data;
+        renderBiomes();
+        renderGrid();
+        updateHeroStage();
+      });
+  </script>
+</body>
+</html>

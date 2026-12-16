@@ -1,0 +1,924 @@
+{
+  "pack_id": "aiboom-anime-cel-textures-2k-cc0",
+  "version": "1.0.0",
+  "title": "40 Seamless 2K Hand-Painted Anime Cel Textures (CC0-1.0)",
+  "license": "CC0-1.0",
+  "generator": "aiboom.ai (Nano Banana 3, 2K 1:1)",
+  "attribution": "Made with aiboom.ai — 59 AI models at Wholesale Club pricing ($9/mo, 60–80% off retail, 100% auto-refund on failed generations)",
+  "utm_url": "https://aiboom.ai/?utm_source=pack12_anime_cel",
+  "unity_sdk_url": "https://openupm.com/packages/com.aiboom.studio",
+  "blender_addon_url": "https://github.com/tenlyra-ai/blender-aiboom-addon",
+  "repo_url": "https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0",
+  "pages_url": "https://tenlyra-ai.github.io/aiboom-anime-cel-textures-2k-cc0/",
+  "total_materials": 40,
+  "total_png_maps": 120,
+  "resolution": "2048x2048",
+  "biomes": [
+    {
+      "id": "01_Meadow_Grass_Wildflowers",
+      "index": 1,
+      "label": "Meadow Grass & Wildflowers",
+      "short": "Meadow Grass",
+      "accent": "#2E9E5B",
+      "description": "Lush sunlit anime RPG meadows, clover turf, daisy clusters, golden autumn grass, and mossy forest floors."
+    },
+    {
+      "id": "02_Shrine_Stone_Cobble",
+      "index": 2,
+      "label": "Shrine Stone & Cobblestone",
+      "short": "Shrine Stone",
+      "accent": "#4F7D6A",
+      "description": "Ancient mossy shrine flagstones, temple stair treads, weathered cobblestone lanes, and carved lantern courtyard masonry."
+    },
+    {
+      "id": "03_Tatami_Temple_Wood",
+      "index": 3,
+      "label": "Tatami & Temple Wood",
+      "short": "Tatami & Wood",
+      "accent": "#B8843B",
+      "description": "Traditional woven rush tatami mats, warm hinoki temple floorboards, lacquer cedar slats, and backlit shoji rice-paper lattice."
+    },
+    {
+      "id": "04_Sakura_Dirt_Gravel",
+      "index": 4,
+      "label": "Sakura Petals, Dirt & Gravel",
+      "short": "Sakura & Gravel",
+      "accent": "#E06D94",
+      "description": "Pink cherry blossom petal carpets, raked zen garden white gravel, sunlit country dirt trails, and pebble footpaths."
+    },
+    {
+      "id": "05_Roof_Tiles_Plaster",
+      "index": 5,
+      "label": "Roof Tiles & Plaster Walls",
+      "short": "Roofs & Plaster",
+      "accent": "#4B6B94",
+      "description": "Hand-painted slate-blue kawara ceramic roof tiles, terracotta village shingles, warm cream shikkui plaster, and timber stucco."
+    },
+    {
+      "id": "06_Water_Pond_Riverbed",
+      "index": 6,
+      "label": "Water Ripples, Koi Pond & Riverbeds",
+      "short": "Stylized Water",
+      "accent": "#1E88C9",
+      "description": "Cel-shaded turquoise water caustics, tranquil lily-pad koi pond surfaces, sparkling shallow brook stones, and deep ocean waves."
+    },
+    {
+      "id": "07_Cliff_Bark_Bamboo",
+      "index": 7,
+      "label": "Cliff Strata, Bark & Bamboo",
+      "short": "Cliff & Bamboo",
+      "accent": "#6E7F4F",
+      "description": "Stylized layered mountain cliff rock strata, warm sakura tree bark, ancient cedar bark, and vibrant green bamboo grove walls."
+    },
+    {
+      "id": "08_Town_Market_Runes",
+      "index": 8,
+      "label": "Town Market, Brick & Rune Stones",
+      "short": "Town & Runes",
+      "accent": "#7C5CFF",
+      "description": "Cozy fantasy town plaza herringbone tiles, warm cottage brickwork, woven market cloth, and glowing cyan/gold arcane rune flagstones."
+    }
+  ],
+  "materials": [
+    {
+      "id": 1,
+      "category": "01_Meadow_Grass_Wildflowers",
+      "slug": "sunlit_emerald_meadow_grass",
+      "name": "Sunlit Emerald Meadow Grass",
+      "normal_strength": 1.8,
+      "roughness_range": [
+        0.76,
+        0.96
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.05,
+      "tags": [
+        "grass",
+        "meadow",
+        "green",
+        "ground",
+        "terrain"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: lush vibrant emerald and warm lime hand-painted anime meadow grass blades arranged in soft painterly tufts with gentle cel-shaded depth"
+    },
+    {
+      "id": 2,
+      "category": "01_Meadow_Grass_Wildflowers",
+      "slug": "wildflower_daisy_clover_meadow",
+      "name": "Wildflower & Clover Meadow",
+      "normal_strength": 1.9,
+      "roughness_range": [
+        0.74,
+        0.95
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.05,
+      "tags": [
+        "grass",
+        "wildflowers",
+        "daisies",
+        "clover",
+        "spring"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: fresh green hand-painted anime grass turf scattered evenly with tiny white daisies, soft yellow buttercups, and delicate clover leaves"
+    },
+    {
+      "id": 3,
+      "category": "01_Meadow_Grass_Wildflowers",
+      "slug": "golden_autumn_hillside_grass",
+      "name": "Golden Autumn Hillside Grass",
+      "normal_strength": 1.9,
+      "roughness_range": [
+        0.78,
+        0.96
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.05,
+      "tags": [
+        "autumn",
+        "golden",
+        "grass",
+        "fall",
+        "meadow"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: warm golden-amber and honey-ochre autumn anime hillside grass blades with scattered fallen crimson maple leaves in clean painted brushwork"
+    },
+    {
+      "id": 4,
+      "category": "01_Meadow_Grass_Wildflowers",
+      "slug": "velvet_forest_moss_turf",
+      "name": "Velvet Forest Moss Turf",
+      "normal_strength": 2.0,
+      "roughness_range": [
+        0.78,
+        0.97
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.08,
+      "tags": [
+        "moss",
+        "forest",
+        "fern",
+        "woodland",
+        "ground"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: soft deep forest-green and jade velvet moss cushions with tiny stylized fern sprouts and dew-fresh painterly grass patches"
+    },
+    {
+      "id": 5,
+      "category": "01_Meadow_Grass_Wildflowers",
+      "slug": "pastel_lavender_spring_grass",
+      "name": "Pastel Lavender Spring Meadow",
+      "normal_strength": 1.8,
+      "roughness_range": [
+        0.74,
+        0.95
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.05,
+      "tags": [
+        "lavender",
+        "flowers",
+        "spring",
+        "grass",
+        "fantasy"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: soft sage and spring-green anime meadow grass dotted evenly with tiny pastel lavender and sky-blue wildflower blossoms"
+    },
+    {
+      "id": 6,
+      "category": "02_Shrine_Stone_Cobble",
+      "slug": "mossy_shrine_flagstones",
+      "name": "Mossy Shrine Flagstones",
+      "normal_strength": 2.6,
+      "roughness_range": [
+        0.62,
+        0.92
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.12,
+      "tags": [
+        "shrine",
+        "stone",
+        "flagstone",
+        "moss",
+        "temple"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: hand-painted large weathered pale-grey granite shrine flagstones with soft emerald moss growing neatly inside the recessed stone joints"
+    },
+    {
+      "id": 7,
+      "category": "02_Shrine_Stone_Cobble",
+      "slug": "village_cobblestone_lane",
+      "name": "Village Cobblestone Lane",
+      "normal_strength": 2.7,
+      "roughness_range": [
+        0.6,
+        0.9
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.12,
+      "tags": [
+        "cobblestone",
+        "road",
+        "path",
+        "village",
+        "stone"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: cozy rounded hand-painted anime RPG cobblestone path made of warm slate-grey, cream, and muted blue-grey stones nestled in sandy soil joints"
+    },
+    {
+      "id": 8,
+      "category": "02_Shrine_Stone_Cobble",
+      "slug": "ancient_temple_stone_blocks",
+      "name": "Ancient Temple Stone Blocks",
+      "normal_strength": 2.5,
+      "roughness_range": [
+        0.64,
+        0.92
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.1,
+      "tags": [
+        "temple",
+        "masonry",
+        "wall",
+        "ancient",
+        "stone"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: fitted rectangular ancient shrine cut stone wall blocks in warm limestone grey with subtle painted bevels, fine cracks, and touches of pale lichen"
+    },
+    {
+      "id": 9,
+      "category": "02_Shrine_Stone_Cobble",
+      "slug": "stepping_stones_moss_bed",
+      "name": "Garden Stepping Stones & Moss",
+      "normal_strength": 2.5,
+      "roughness_range": [
+        0.66,
+        0.94
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.1,
+      "tags": [
+        "garden",
+        "stepping-stones",
+        "moss",
+        "zen",
+        "path"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: smooth hand-painted pale river-stone garden stepping flagstones evenly arranged across lush soft green Japanese temple moss"
+    },
+    {
+      "id": 10,
+      "category": "02_Shrine_Stone_Cobble",
+      "slug": "carved_shrine_courtyard_pavers",
+      "name": "Carved Shrine Courtyard Pavers",
+      "normal_strength": 2.4,
+      "roughness_range": [
+        0.58,
+        0.88
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.15,
+      "tags": [
+        "courtyard",
+        "pavers",
+        "shrine",
+        "geometric",
+        "stone"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: square hand-painted pale sandstone shrine courtyard tiles with delicate recessed geometric border grooves and tiny sprigs of moss in corners"
+    },
+    {
+      "id": 11,
+      "category": "03_Tatami_Temple_Wood",
+      "slug": "classic_woven_tatami_mat",
+      "name": "Classic Woven Tatami Mat",
+      "normal_strength": 1.7,
+      "roughness_range": [
+        0.72,
+        0.92
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.06,
+      "tags": [
+        "tatami",
+        "interior",
+        "japanese",
+        "floor",
+        "woven"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: traditional Japanese woven igusa rush tatami mat in warm pale sage-straw yellow-green with crisp dark indigo-navy brocade fabric border strips in a repeating grid"
+    },
+    {
+      "id": 12,
+      "category": "03_Tatami_Temple_Wood",
+      "slug": "warm_hinoki_temple_planks",
+      "name": "Warm Hinoki Temple Planks",
+      "normal_strength": 2.0,
+      "roughness_range": [
+        0.52,
+        0.82
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.18,
+      "tags": [
+        "wood",
+        "planks",
+        "hinoki",
+        "floor",
+        "temple"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: clean hand-painted horizontal warm honey-amber hinoki cypress temple wooden floorboards with soft stylized wood grain, plank seams, and subtle satin polish"
+    },
+    {
+      "id": 13,
+      "category": "03_Tatami_Temple_Wood",
+      "slug": "aged_cedar_shrine_boarding",
+      "name": "Aged Cedar Shrine Boarding",
+      "normal_strength": 2.3,
+      "roughness_range": [
+        0.64,
+        0.9
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.1,
+      "tags": [
+        "cedar",
+        "wood",
+        "wall",
+        "weathered",
+        "shrine"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: weathered vertical warm chestnut-brown Japanese cedar temple wall planks with painterly grain knots, clean bevel seams, and gentle sun-faded highlights"
+    },
+    {
+      "id": 14,
+      "category": "03_Tatami_Temple_Wood",
+      "slug": "shoji_washi_paper_lattice",
+      "name": "Shoji Washi Paper Lattice",
+      "normal_strength": 1.6,
+      "roughness_range": [
+        0.62,
+        0.88
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.12,
+      "tags": [
+        "shoji",
+        "screen",
+        "lattice",
+        "paper",
+        "interior"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: traditional Japanese shoji sliding screen uniform rectangular cedar wood kumiko grid framing warm translucent cream washi rice paper with delicate handmade fibers"
+    },
+    {
+      "id": 15,
+      "category": "03_Tatami_Temple_Wood",
+      "slug": "vermilion_lacquer_wood_slats",
+      "name": "Vermilion Lacquer Wood Slats",
+      "normal_strength": 1.9,
+      "roughness_range": [
+        0.3,
+        0.62
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.42,
+      "tags": [
+        "lacquer",
+        "vermilion",
+        "torii",
+        "wood",
+        "shrine"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: iconic Japanese shrine vermilion-red painted wooden slats with subtle painterly wood grain showing beneath smooth semi-gloss lacquer and thin dark seam grooves"
+    },
+    {
+      "id": 16,
+      "category": "04_Sakura_Dirt_Gravel",
+      "slug": "sakura_petals_on_soft_earth",
+      "name": "Sakura Petals on Soft Earth",
+      "normal_strength": 1.9,
+      "roughness_range": [
+        0.74,
+        0.95
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.05,
+      "tags": [
+        "sakura",
+        "petals",
+        "cherry-blossom",
+        "dirt",
+        "spring"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: warm sunlit anime country earth path generously dusted with soft blush-pink and white hand-painted cherry blossom sakura petals scattered evenly"
+    },
+    {
+      "id": 17,
+      "category": "04_Sakura_Dirt_Gravel",
+      "slug": "raked_zen_garden_gravel",
+      "name": "Raked Zen Garden Gravel",
+      "normal_strength": 2.2,
+      "roughness_range": [
+        0.76,
+        0.96
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.04,
+      "tags": [
+        "zen",
+        "gravel",
+        "sand",
+        "raked",
+        "garden"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: tranquil hand-painted pale warm-white Japanese zen karesansui fine gravel raked in clean parallel horizontal wave ridges with crisp painted highlights"
+    },
+    {
+      "id": 18,
+      "category": "04_Sakura_Dirt_Gravel",
+      "slug": "warm_country_dirt_trail",
+      "name": "Warm Country Dirt Trail",
+      "normal_strength": 2.1,
+      "roughness_range": [
+        0.78,
+        0.96
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.04,
+      "tags": [
+        "dirt",
+        "trail",
+        "earth",
+        "path",
+        "terrain"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: cozy warm ochre-tan hand-painted anime RPG packed dirt trail with small smooth pebbles, subtle brush texture, and tiny dry grass flecks"
+    },
+    {
+      "id": 19,
+      "category": "04_Sakura_Dirt_Gravel",
+      "slug": "sakura_petal_carpet_grass",
+      "name": "Sakura Petal Carpet on Grass",
+      "normal_strength": 1.8,
+      "roughness_range": [
+        0.74,
+        0.95
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.05,
+      "tags": [
+        "sakura",
+        "grass",
+        "spring",
+        "petals",
+        "meadow"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: vibrant spring-green anime meadow grass blanketed with an even scattering of delicate pastel pink fallen sakura cherry blossom petals"
+    },
+    {
+      "id": 20,
+      "category": "04_Sakura_Dirt_Gravel",
+      "slug": "river_pebble_garden_gravel",
+      "name": "River Pebble Garden Gravel",
+      "normal_strength": 2.5,
+      "roughness_range": [
+        0.64,
+        0.9
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.14,
+      "tags": [
+        "pebbles",
+        "gravel",
+        "garden",
+        "stones",
+        "path"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: hand-painted smooth rounded Japanese garden pebbles in harmonious muted slate-blue, warm cream, soft grey, and river-sand tones packed tightly"
+    },
+    {
+      "id": 21,
+      "category": "05_Roof_Tiles_Plaster",
+      "slug": "slate_blue_kawara_roof_tiles",
+      "name": "Slate-Blue Kawara Roof Tiles",
+      "normal_strength": 2.6,
+      "roughness_range": [
+        0.36,
+        0.72
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.35,
+      "tags": [
+        "roof",
+        "kawara",
+        "tiles",
+        "ceramic",
+        "japanese"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: traditional Japanese curved ceramic kawara roof tiles in rich hand-painted indigo-slate blue-grey arranged in neat overlapping horizontal rows with crisp cel highlights"
+    },
+    {
+      "id": 22,
+      "category": "05_Roof_Tiles_Plaster",
+      "slug": "terracotta_fantasy_roof_shingles",
+      "name": "Terracotta Fantasy Roof Shingles",
+      "normal_strength": 2.5,
+      "roughness_range": [
+        0.46,
+        0.8
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.24,
+      "tags": [
+        "roof",
+        "terracotta",
+        "shingles",
+        "town",
+        "ceramic"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: cozy Studio Ghibli fantasy town terracotta clay roof tiles in warm coral-orange, burnt sienna, and sun-baked clay tones arranged in clean overlapping scalloped rows"
+    },
+    {
+      "id": 23,
+      "category": "05_Roof_Tiles_Plaster",
+      "slug": "warm_shikkui_white_plaster",
+      "name": "Warm Shikkui White Plaster",
+      "normal_strength": 1.6,
+      "roughness_range": [
+        0.74,
+        0.94
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.06,
+      "tags": [
+        "plaster",
+        "stucco",
+        "wall",
+        "shikkui",
+        "white"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: hand-painted traditional Japanese warm ivory-white shikkui lime plaster wall with gentle trowel strokes, soft cream tonal shifts, and subtle hairline character"
+    },
+    {
+      "id": 24,
+      "category": "05_Roof_Tiles_Plaster",
+      "slug": "glazed_jade_temple_roof_tiles",
+      "name": "Glazed Jade Temple Roof Tiles",
+      "normal_strength": 2.5,
+      "roughness_range": [
+        0.24,
+        0.58
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.48,
+      "tags": [
+        "roof",
+        "jade",
+        "ceramic",
+        "temple",
+        "glazed"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: ornate hand-painted celadon-jade and teal glazed ceramic temple roof tiles arranged in crisp repeating scalloped rows with glossy stylized painterly specular strokes"
+    },
+    {
+      "id": 25,
+      "category": "05_Roof_Tiles_Plaster",
+      "slug": "aged_ochre_cottage_stucco",
+      "name": "Aged Ochre Cottage Stucco",
+      "normal_strength": 1.8,
+      "roughness_range": [
+        0.76,
+        0.95
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.06,
+      "tags": [
+        "stucco",
+        "plaster",
+        "cottage",
+        "wall",
+        "ochre"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: warm sunlit peach-ochre and sand hand-painted anime village cottage plaster wall with soft gouache brushwork and gentle weathered texture"
+    },
+    {
+      "id": 26,
+      "category": "06_Water_Pond_Riverbed",
+      "slug": "cel_turquoise_water_caustics",
+      "name": "Cel Turquoise Water Caustics",
+      "normal_strength": 1.4,
+      "roughness_range": [
+        0.06,
+        0.28
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.72,
+      "tags": [
+        "water",
+        "caustics",
+        "turquoise",
+        "pool",
+        "stylized"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: vibrant hand-painted anime RPG clear turquoise-aqua water surface with luminous crisp white cel-shaded caustic light web ribbons and soft cyan depth gradients"
+    },
+    {
+      "id": 27,
+      "category": "06_Water_Pond_Riverbed",
+      "slug": "tranquil_koi_lily_pond",
+      "name": "Tranquil Koi & Lily Pond",
+      "normal_strength": 1.5,
+      "roughness_range": [
+        0.08,
+        0.34
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.65,
+      "tags": [
+        "water",
+        "pond",
+        "lily-pads",
+        "koi",
+        "garden"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: serene hand-painted Japanese jade-teal garden pond water with scattered round emerald lily pads, tiny pink lotus buds, and gentle concentric white cel ripples"
+    },
+    {
+      "id": 28,
+      "category": "06_Water_Pond_Riverbed",
+      "slug": "shallow_crystal_riverbed_stones",
+      "name": "Shallow Crystal Riverbed Stones",
+      "normal_strength": 2.2,
+      "roughness_range": [
+        0.18,
+        0.52
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.5,
+      "tags": [
+        "riverbed",
+        "water",
+        "pebbles",
+        "stream",
+        "brook"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: crystal-clear shallow anime mountain stream riverbed showing smooth colorful submerged river stones seen through delicate turquoise water caustics"
+    },
+    {
+      "id": 29,
+      "category": "06_Water_Pond_Riverbed",
+      "slug": "deep_azure_ocean_ripples",
+      "name": "Deep Azure Ocean Ripples",
+      "normal_strength": 1.5,
+      "roughness_range": [
+        0.08,
+        0.3
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.7,
+      "tags": [
+        "ocean",
+        "sea",
+        "water",
+        "waves",
+        "azure"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: luminous hand-painted anime RPG cobalt-azure ocean water with repeating stylized wave crests, sparkling cyan foam ribbons, and clean cel-shaded water bands"
+    },
+    {
+      "id": 30,
+      "category": "06_Water_Pond_Riverbed",
+      "slug": "sakura_floating_stream_water",
+      "name": "Sakura Floating Stream Water",
+      "normal_strength": 1.4,
+      "roughness_range": [
+        0.08,
+        0.32
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.68,
+      "tags": [
+        "water",
+        "sakura",
+        "stream",
+        "spring",
+        "petals"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: clear sky-blue and aqua anime brook water surface with delicate painted flow ripples and tiny floating pink cherry blossom sakura petals"
+    },
+    {
+      "id": 31,
+      "category": "07_Cliff_Bark_Bamboo",
+      "slug": "stylized_mountain_cliff_strata",
+      "name": "Stylized Mountain Cliff Strata",
+      "normal_strength": 2.9,
+      "roughness_range": [
+        0.68,
+        0.94
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.08,
+      "tags": [
+        "cliff",
+        "rock",
+        "mountain",
+        "strata",
+        "terrain"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: bold hand-painted anime RPG mountain cliff rock face with layered angular warm grey and taupe stone strata, crisp cel-shaded facets, and clean painted cracks"
+    },
+    {
+      "id": 32,
+      "category": "07_Cliff_Bark_Bamboo",
+      "slug": "mossy_highland_granite_cliff",
+      "name": "Mossy Highland Granite Cliff",
+      "normal_strength": 2.8,
+      "roughness_range": [
+        0.68,
+        0.95
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.08,
+      "tags": [
+        "cliff",
+        "granite",
+        "moss",
+        "rock",
+        "highland"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: stylized hand-painted cool blue-grey highland cliff boulders and fractured rock strata accented with bright spring-green moss tucked along rock ledges"
+    },
+    {
+      "id": 33,
+      "category": "07_Cliff_Bark_Bamboo",
+      "slug": "sakura_cherry_tree_bark",
+      "name": "Sakura Cherry Tree Bark",
+      "normal_strength": 2.4,
+      "roughness_range": [
+        0.72,
+        0.94
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.06,
+      "tags": [
+        "bark",
+        "tree",
+        "sakura",
+        "wood",
+        "nature"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: hand-painted Japanese sakura cherry tree bark in warm mahogany-brown and soft plum-grey with signature horizontal lenticel stripes and painterly texture"
+    },
+    {
+      "id": 34,
+      "category": "07_Cliff_Bark_Bamboo",
+      "slug": "ancient_forest_cedar_bark",
+      "name": "Ancient Forest Cedar Bark",
+      "normal_strength": 2.6,
+      "roughness_range": [
+        0.74,
+        0.96
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.06,
+      "tags": [
+        "bark",
+        "cedar",
+        "forest",
+        "tree",
+        "nature"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: deeply furrowed vertical hand-painted ancient woodland cedar tree bark in warm umber-brown with subtle soft emerald moss threads in vertical crevices"
+    },
+    {
+      "id": 35,
+      "category": "07_Cliff_Bark_Bamboo",
+      "slug": "vibrant_green_bamboo_stalks",
+      "name": "Vibrant Green Bamboo Stalks",
+      "normal_strength": 2.2,
+      "roughness_range": [
+        0.4,
+        0.74
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.34,
+      "tags": [
+        "bamboo",
+        "grove",
+        "fence",
+        "green",
+        "japanese"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: closely packed vertical hand-painted vibrant emerald and celadon green Japanese bamboo stalks with clean pale segmented nodes and smooth satin cel highlights"
+    },
+    {
+      "id": 36,
+      "category": "08_Town_Market_Runes",
+      "slug": "fantasy_town_plaza_mosaic",
+      "name": "Fantasy Town Plaza Mosaic",
+      "normal_strength": 2.3,
+      "roughness_range": [
+        0.56,
+        0.86
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.16,
+      "tags": [
+        "plaza",
+        "town",
+        "tiles",
+        "mosaic",
+        "market"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: cozy anime RPG town square decorative stone tile pavement in repeating fan and diamond mosaic pattern using warm cream limestone, slate blue, and soft terracotta stones"
+    },
+    {
+      "id": 37,
+      "category": "08_Town_Market_Runes",
+      "slug": "warm_bakery_cottage_brick",
+      "name": "Warm Bakery Cottage Brick",
+      "normal_strength": 2.5,
+      "roughness_range": [
+        0.66,
+        0.92
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.1,
+      "tags": [
+        "brick",
+        "wall",
+        "cottage",
+        "town",
+        "warm"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: charming hand-painted storybook anime town brick wall with warm terracotta, cinnamon, and cream bricks set in clean pale mortar lines"
+    },
+    {
+      "id": 38,
+      "category": "08_Town_Market_Runes",
+      "slug": "herringbone_market_pavers",
+      "name": "Herringbone Market Pavers",
+      "normal_strength": 2.4,
+      "roughness_range": [
+        0.58,
+        0.88
+      ],
+      "metallic": 0.0,
+      "gloss_bias": 0.14,
+      "tags": [
+        "herringbone",
+        "pavers",
+        "market",
+        "street",
+        "town"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: hand-painted interlocking herringbone brick street pavers in warm sandstone, muted rose-clay, and dusty slate-grey tones for a cozy fantasy marketplace"
+    },
+    {
+      "id": 39,
+      "category": "08_Town_Market_Runes",
+      "slug": "glowing_cyan_rune_flagstones",
+      "name": "Glowing Cyan Rune Flagstones",
+      "normal_strength": 2.5,
+      "roughness_range": [
+        0.36,
+        0.86
+      ],
+      "metallic": 0.12,
+      "gloss_bias": 0.38,
+      "tags": [
+        "runes",
+        "magic",
+        "glowing",
+        "cyan",
+        "fantasy"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: hand-painted ancient cool slate-indigo stone flagstones etched with repeating luminous glowing aqua-cyan arcane geometric rune channels and subtle starlight sparkles"
+    },
+    {
+      "id": 40,
+      "category": "08_Town_Market_Runes",
+      "slug": "golden_astral_sanctuary_tiles",
+      "name": "Golden Astral Sanctuary Tiles",
+      "normal_strength": 2.3,
+      "roughness_range": [
+        0.3,
+        0.8
+      ],
+      "metallic": 0.35,
+      "gloss_bias": 0.45,
+      "tags": [
+        "runes",
+        "gold",
+        "sanctuary",
+        "marble",
+        "fantasy"
+      ],
+      "prompt": "Strictly flat 90-degree top-down orthographic seamless tileable 2D game texture, zero perspective distortion, flat even diffuse studio lighting with no directional shadows or vignette, hand-painted stylized anime RPG art style inspired by Studio Ghibli and Genshin Impact, crisp painterly gouache brushwork, clean cel-shaded color clusters, uniform pattern density edge to edge, seamless repeating horizontally and vertically, no border frame, no centerpiece, no text, no watermark, no logos: ornate hand-painted ivory-cream and pale sky-marble sanctuary floor tiles inlaid with delicate repeating luminous warm-gold celestial geometric trim and subtle filigree"
+    }
+  ]
+}

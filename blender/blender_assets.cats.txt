@@ -1,0 +1,11 @@
+VERSION 1
+
+fbd99f3d-4d12-5bce-91e2-0102fe9c3d19:Anime Cel RPG 2K:Anime Cel RPG 2K
+97be18dd-03f9-5ea7-947c-cad76b61d24f:Anime Cel RPG 2K/01 Meadow Grass & Wildflowers:01 Meadow Grass & Wildflowers
+7059a0f3-cbc2-59a0-b8b3-ee5f18abfa74:Anime Cel RPG 2K/02 Shrine Stone & Cobblestone:02 Shrine Stone & Cobblestone
+a773d543-941e-5c45-8622-623b17542b6f:Anime Cel RPG 2K/03 Tatami & Temple Wood:03 Tatami & Temple Wood
+a7c8c1b5-99db-5f79-8d31-44aa58359b59:Anime Cel RPG 2K/04 Sakura Petals, Dirt & Gravel:04 Sakura Petals, Dirt & Gravel
+0a1cfff6-22d5-576c-924c-d68118cd3a94:Anime Cel RPG 2K/05 Roof Tiles & Plaster Walls:05 Roof Tiles & Plaster Walls
+09582f2e-1a6a-5a1b-a964-700ab85d8827:Anime Cel RPG 2K/06 Water Ripples, Koi Pond & Riverbeds:06 Water Ripples, Koi Pond & Riverbeds
+55ec28da-5003-51cd-ba94-59678fe8ebfc:Anime Cel RPG 2K/07 Cliff Strata, Bark & Bamboo:07 Cliff Strata, Bark & Bamboo
+32e907b8-f11b-5867-82c1-7e18b2d11163:Anime Cel RPG 2K/08 Town Market, Brick & Rune Stones:08 Town Market, Brick & Rune Stones

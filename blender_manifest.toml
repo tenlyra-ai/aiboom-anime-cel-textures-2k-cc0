@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "aiboom_anime_cel_textures_2k"
+version = "1.0.0"
+name = "40 Seamless 2K Hand-Painted Anime Cel Textures (CC0)"
+tagline = "40 seamless 2K hand-painted Anime RPG textures (120 PBR/Cel maps, CC0)"
+maintainer = "aiboom.ai <support@aiboom.ai>"
+type = "asset-library"
+website = "https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0"
+
+tags = ["Material", "Stylized", "Game Engine"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:CC0-1.0",
+]
