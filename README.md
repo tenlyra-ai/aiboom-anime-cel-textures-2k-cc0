@@ -1,5 +1,10 @@
 # 40 Seamless 2K Hand-Painted Anime Cel Textures (CC0-1.0)
 
+> **[Start Free at aiboom.ai (45 Free Credits — No Card Required) →](https://aiboom.ai/?utm_source=github&utm_medium=readme&utm_campaign=pack07_anime_cel)**
+>
+> Powered by **[aiboom.ai](https://aiboom.ai/?utm_source=github&utm_medium=readme&utm_campaign=pack07_anime_cel)** — run **Seedance 2.6** (15s cinema with native audio), **Kling 4.5**, **Nano Banana 3**, **Ideogram 4.6**, and **Suno V6** under **`$9/mo` Wholesale Club** (250 credits included, 60–80% off retail, 100% auto-refund).
+
+
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-10B981.svg)](LICENSE)
 [![Resolution: 2048x2048](https://img.shields.io/badge/Resolution-2K_Lossless_PNG-0F172A.svg)](https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0/releases/tag/v1.0.0)
 [![Live Gallery](https://img.shields.io/badge/Interactive_Gallery-Tile_Preview_Live-2563EB.svg)](https://tenlyra-ai.github.io/aiboom-anime-cel-textures-2k-cc0/)
